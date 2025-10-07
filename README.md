@@ -33,3 +33,6 @@ Hosted NGINX successfully on EC2.
 Mapped free domain via DuckDNS.
 
 Practiced SSH, security groups, and basic networking.
+
+![NGINX Screenshot](screenshots/nginx.jpg)
+
